@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hardik Patel | Senior Full Stack Engineer, Senior Frontend Engineer, AI Engineer</title>
+<meta name="description" content="Hardik Patel: senior full stack and frontend engineer with 9 years of experience in React, Next.js, TypeScript, Node.js, Laravel and CakePHP. Lead Developer for a team of 7. Open to remote and relocation roles.">
+<meta name="keywords" content="Hardik Patel, Senior Full Stack Engineer, Senior Frontend Engineer, AI Engineer, React, Next.js, TypeScript, Node.js, Laravel, CakePHP, Drupal, WordPress, Ahmedabad, Remote">
+<meta name="author" content="Hardik Patel">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hardik Patel | Senior Full Stack and Frontend Engineer">
+<meta property="og:description" content="9 years shipping production web applications. React, Next.js, TypeScript, Node.js, Laravel, CakePHP. Lead Developer, team of 7.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b1120">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hardik Patel",
+  "jobTitle": "Senior Full Stack Engineer",
+  "email": "mailto:hardikpatel.hp2810@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "addressCountry": "IN" },
+  "sameAs": ["https://www.linkedin.com/in/hardik-patel-904767181z"],
+  "knowsAbout": ["React", "Next.js", "TypeScript", "Node.js", "Laravel", "CakePHP", "Drupal", "WordPress", "PostgreSQL", "MySQL", "REST APIs"]
+}
+</script>
+<style>
+:root {
+  --bg: #0b1120; --bg-alt: #0f172a; --card: #131c31; --border: #1f2a44;
+  --text: #e6ebf5; --muted: #94a3b8; --accent: #38bdf8; --accent-2: #818cf8;
+  --accent-ink: #06121f; --chip: #18233d; --shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+[data-theme="light"] {
+  --bg: #f8fafc; --bg-alt: #ffffff; --card: #ffffff; --border: #e2e8f0;
+  --text: #0f172a; --muted: #52607a; --accent: #0369a1; --accent-2: #4f46e5;
+  --accent-ink: #ffffff; --chip: #eef2f9; --shadow: 0 10px 30px rgba(15,23,42,.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img, svg { max-width: 100%; }
+.container { width: min(1120px, 92%); margin: 0 auto; }
+.mono { font-family: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--accent); color: var(--accent-ink); padding: 8px 12px; border-radius: 8px; z-index: 100; }
+
+/* Nav */
+header.nav { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.brand { font-weight: 800; letter-spacing: .3px; color: var(--text); font-size: 1.05rem; }
+.brand span { color: var(--accent); }
+.nav-links { display: flex; gap: 26px; align-items: center; }
+.nav-links a { color: var(--muted); font-size: .92rem; font-weight: 500; }
+.nav-links a:hover, .nav-links a.active { color: var(--text); text-decoration: none; }
+.nav-actions { display: flex; gap: 10px; align-items: center; }
+.icon-btn { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; display: grid; place-items: center; font-size: 1rem; }
+.menu-btn { display: none; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px; font-weight: 600; font-size: .95rem; border: 1px solid transparent; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
+.btn:hover { text-decoration: none; transform: translateY(-2px); }
+.btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: var(--accent-ink); box-shadow: var(--shadow); }
+.btn-ghost { background: var(--card); color: var(--text); border-color: var(--border); }
+.btn-sm { padding: 8px 14px; font-size: .85rem; border-radius: 10px; }
+
+/* Hero */
+.hero { position: relative; padding: 92px 0 70px; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: -20% -10% auto auto; width: 620px; height: 620px; background: radial-gradient(circle, color-mix(in srgb, var(--accent-2) 30%, transparent), transparent 65%); pointer-events: none; }
+.hero::after { content: ""; position: absolute; inset: auto auto -30% -10%; width: 520px; height: 520px; background: radial-gradient(circle, color-mix(in srgb, var(--accent) 22%, transparent), transparent 65%); pointer-events: none; }
+.hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.25fr .75fr; gap: 48px; align-items: center; }
+.badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: var(--chip); border: 1px solid var(--border); font-size: .82rem; color: var(--muted); font-weight: 500; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 4px rgba(34,197,94,.18); }
+h1 { font-size: clamp(2.4rem, 5.6vw, 4.1rem); line-height: 1.08; margin: 20px 0 10px; letter-spacing: -1.5px; font-weight: 800; }
+.grad { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.roles { font-size: clamp(1.1rem, 2.4vw, 1.5rem); font-weight: 600; min-height: 2.2em; color: var(--text); }
+.roles .cursor { display: inline-block; width: 2px; height: 1.1em; background: var(--accent); vertical-align: text-bottom; margin-left: 3px; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.lead { color: var(--muted); font-size: 1.08rem; max-width: 620px; margin: 8px 0 28px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 26px; color: var(--muted); font-size: .9rem; }
+.hero-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
+.hero-card .bar { display: flex; gap: 6px; padding: 12px 14px; border-bottom: 1px solid var(--border); }
+.hero-card .bar i { width: 11px; height: 11px; border-radius: 50%; background: var(--border); }
+.hero-card pre { margin: 0; padding: 18px 18px 22px; font-size: .82rem; line-height: 1.75; overflow-x: auto; color: var(--muted); }
+.k { color: var(--accent-2); } .s { color: #34d399; } .p { color: var(--accent); }
+[data-theme="light"] .s { color: #047857; }
+
+/* Stats */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 56px; position: relative; z-index: 1; }
+.stat { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+.stat b { display: block; font-size: 2rem; font-weight: 800; letter-spacing: -1px; }
+.stat span { color: var(--muted); font-size: .88rem; }
+
+/* Sections */
+section { padding: 84px 0; }
+section.alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.eyebrow { color: var(--accent); font-size: .8rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; }
+h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); margin: 8px 0 12px; letter-spacing: -.8px; line-height: 1.2; }
+.sub { color: var(--muted); max-width: 680px; margin: 0 0 40px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; transition: transform .2s ease, border-color .2s ease; }
+.card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--accent) 55%, var(--border)); }
+.card h3 { margin: 0 0 8px; font-size: 1.15rem; letter-spacing: -.2px; }
+.card p { margin: 0 0 14px; color: var(--muted); font-size: .95rem; }
+.card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: .93rem; }
+.card li { margin-bottom: 6px; }
+.ico { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 16px; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 22%, transparent), color-mix(in srgb, var(--accent-2) 22%, transparent)); border: 1px solid var(--border); color: var(--accent); }
+.ico svg { width: 22px; height: 22px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 5px 11px; border-radius: 8px; background: var(--chip); border: 1px solid var(--border); font-size: .8rem; color: var(--text); font-weight: 500; }
+.skill-group h3 { font-size: .95rem; margin: 0 0 12px; }
+
+/* Timeline */
+.timeline { position: relative; margin-left: 8px; padding-left: 30px; border-left: 2px solid var(--border); }
+.job { position: relative; padding-bottom: 38px; }
+.job:last-child { padding-bottom: 0; }
+.job::before { content: ""; position: absolute; left: -38px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg); box-shadow: 0 0 0 2px var(--accent); }
+.job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; }
+.job h3 { margin: 0; font-size: 1.15rem; }
+.job .where { color: var(--accent); font-weight: 600; font-size: .95rem; }
+.job .when { color: var(--muted); font-size: .85rem; }
+.job ul { color: var(--muted); padding-left: 18px; margin: 12px 0 14px; font-size: .95rem; }
+.job li { margin-bottom: 7px; }
+
+/* Projects */
+.project { display: flex; flex-direction: column; }
+.project .tag { font-size: .75rem; color: var(--accent); font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+.project .chips { margin-top: auto; padding-top: 14px; }
+
+/* Awards / education */
+.award { display: flex; gap: 16px; align-items: flex-start; }
+.award .ico { flex: none; margin: 0; }
+.award h3 { margin: 0 0 4px; font-size: 1.02rem; }
+.award p { margin: 0; color: var(--muted); font-size: .92rem; }
+
+/* Contact */
+.contact-box { background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, var(--card)), color-mix(in srgb, var(--accent-2) 14%, var(--card))); border: 1px solid var(--border); border-radius: 24px; padding: 52px 40px; text-align: center; }
+.contact-box h2 { margin-top: 0; }
+.contact-box .sub { margin: 0 auto 28px; }
+.contact-box .cta { justify-content: center; }
+.contact-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin-top: 28px; color: var(--muted); font-size: .93rem; }
+footer { padding: 28px 0; color: var(--muted); font-size: .85rem; text-align: center; border-top: 1px solid var(--border); }
+
+/* Reveal */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } .roles .cursor { animation: none; } }
+
+@media (max-width: 920px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-card { display: none; }
+  .grid-3 { grid-template-columns: 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .menu-btn { display: grid; }
+  .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--bg-alt); border-bottom: 1px solid var(--border); padding: 8px 4%; align-items: stretch; }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 12px 0; }
+  .nav-cv { display: none; }
+  section { padding: 60px 0; }
+  .hero { padding: 56px 0 48px; }
+  .contact-box { padding: 36px 22px; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">Hardik<span>.</span>Patel</a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm nav-cv" href="#resume">Download CV</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle light and dark theme" title="Toggle theme">☾</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><i class="dot"></i> Open to senior and lead roles: remote, India, or relocation</span>
+        <h1>Hi, I'm <span class="grad">Hardik Patel</span></h1>
+        <div class="roles" aria-live="polite"><span id="role">Senior Full Stack Engineer</span><span class="cursor"></span></div>
+        <p class="lead">9 years shipping production web applications end to end. I build React, Next.js and TypeScript front ends on top of Node.js, Laravel and CakePHP back ends, and I led a team of 7 as Lead Developer for 3.5 years.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Hire me</a>
+          <a class="btn btn-ghost" href="#resume">Download CV</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/hardik-patel-904767181z" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="hero-meta">
+          <span>📍 Ahmedabad, India (IST, UTC+5:30)</span>
+          <span>⚡ Available immediately or within 30 days</span>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i></div>
+<pre class="mono"><span class="k">const</span> hardik = {
+  <span class="p">role</span>: <span class="s">"Senior Engineer / Lead"</span>,
+  <span class="p">experience</span>: <span class="s">"9 years"</span>,
+  <span class="p">frontend</span>: [<span class="s">"React"</span>, <span class="s">"Next.js"</span>,
+             <span class="s">"TypeScript"</span>],
+  <span class="p">backend</span>: [<span class="s">"Node.js"</span>, <span class="s">"Laravel"</span>,
+            <span class="s">"CakePHP"</span>],
+  <span class="p">cms</span>: [<span class="s">"Drupal"</span>, <span class="s">"WordPress"</span>,
+        <span class="s">"Strapi"</span>],
+  <span class="p">data</span>: [<span class="s">"PostgreSQL"</span>, <span class="s">"MySQL"</span>,
+         <span class="s">"Prisma"</span>],
+  <span class="p">ledTeamOf</span>: <span class="k">7</span>,
+  <span class="p">openToWork</span>: <span class="k">true</span>,
+};</pre>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat reveal"><b class="grad" data-count="9" data-suffix="">9</b><span>Years of production experience</span></div>
+      <div class="stat reveal"><b class="grad" data-count="7" data-suffix="">7</b><span>Engineers led as Lead Developer</span></div>
+      <div class="stat reveal"><b class="grad" data-count="5" data-suffix="+">5+</b><span>Client products sharing my component libraries</span></div>
+      <div class="stat reveal"><b class="grad" data-count="4" data-suffix="">4</b><span>Company awards, 2023 to 2025</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="alt">
+  <div class="container">
+    <span class="eyebrow">About</span>
+    <h2>An engineer who owns the whole feature</h2>
+    <div class="grid-2">
+      <div class="reveal">
+        <p>I started in 2017 as a PHP developer building WordPress and Drupal sites, moved into government and enterprise portals on Drupal and CakePHP, and for the last several years have been building typed React and Next.js applications with Node.js and PHP back ends at Biztech Consultancy.</p>
+        <p>That path means I am comfortable on both sides of the API. I design the schema, build and document the REST endpoints, wire up payments and third-party services, and then build the interface that customers actually use.</p>
+      </div>
+      <div class="reveal">
+        <p>As Lead Developer on the Proofed platform I ran a team of 7 for 3.5 years: task analysis and planning, technical direction, deployments, code review, mentoring, and daily communication with the client through JIRA and Slack.</p>
+        <p>I care about clean, testable code (SOLID, Jest, PHPUnit, ESLint, Prettier) and about proposing feasible options to clients instead of only executing tickets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise">
+  <div class="container">
+    <span class="eyebrow">What I do</span>
+    <h2>Three ways I can help your team</h2>
+    <p class="sub">One engineer, three strengths. Pick the role you are hiring for and download the matching CV below.</p>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+        <h3>Senior Full Stack Engineer</h3>
+        <p>APIs, data and UI delivered together, from schema to deployment.</p>
+        <ul>
+          <li>Laravel and CakePHP back ends, Node.js via Next.js API routes</li>
+          <li>REST API design with JWT, Swagger and queue jobs</li>
+          <li>PostgreSQL, MySQL and MariaDB with Prisma schema design and migrations</li>
+          <li>Drupal 7 and 8, WordPress themes and plugins, Strapi headless CMS</li>
+          <li>AWS (EC2, S3), Azure and Docker</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 22h8M12 18v4"/></svg></div>
+        <h3>Senior Frontend Engineer</h3>
+        <p>Typed, tested, reusable interfaces that stay consistent across products.</p>
+        <ul>
+          <li>React, Next.js and TypeScript, plus Vue.js</li>
+          <li>Atomic-design component libraries reused across 5+ products</li>
+          <li>Redux, React Query and Formik for state and complex forms</li>
+          <li>Admin panels and data-dense internal UI</li>
+          <li>Jest unit tests, ESLint, Prettier, responsive and cross-browser builds</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg></div>
+        <h3>AI Engineer</h3>
+        <p>AI-assisted engineering that ships faster without lowering the quality bar.</p>
+        <ul>
+          <li>Agentic coding workflows with Claude Code in day-to-day delivery</li>
+          <li>Custom agent skills and prompts for repeatable engineering tasks</li>
+          <li>MCP tool integrations connecting AI agents to real systems</li>
+          <li>Scheduled, automated agent runs for recurring work</li>
+          <li>Human review, tests and linting on every AI-assisted change</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="alt">
+  <div class="container">
+    <span class="eyebrow">Toolbox</span>
+    <h2>Technical skills</h2>
+    <p class="sub">The technologies I work with day to day.</p>
+    <div class="grid-3">
+      <div class="card skill-group reveal"><h3>Frontend</h3><div class="chips"><span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">JavaScript (ES6+)</span><span class="chip">Vue.js</span><span class="chip">Redux</span><span class="chip">React Query</span><span class="chip">Formik</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">jQuery</span><span class="chip">Atomic design</span></div></div>
+      <div class="card skill-group reveal"><h3>Backend</h3><div class="chips"><span class="chip">Node.js</span><span class="chip">PHP</span><span class="chip">Laravel</span><span class="chip">CakePHP</span><span class="chip">Core PHP (custom MVC)</span><span class="chip">REST API design</span><span class="chip">JWT</span><span class="chip">Swagger</span><span class="chip">Queue jobs</span></div></div>
+      <div class="card skill-group reveal"><h3>CMS</h3><div class="chips"><span class="chip">Drupal 7 and 8</span><span class="chip">WordPress themes</span><span class="chip">WordPress plugins</span><span class="chip">Strapi headless CMS</span></div></div>
+      <div class="card skill-group reveal"><h3>Databases and ORM</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">Prisma</span><span class="chip">Schema design</span><span class="chip">Migrations</span></div></div>
+      <div class="card skill-group reveal"><h3>Integrations</h3><div class="chips"><span class="chip">Stripe</span><span class="chip">Xero</span><span class="chip">Customer.io</span><span class="chip">Google OAuth2</span><span class="chip">Google Drive API</span><span class="chip">Google Maps API</span><span class="chip">CloudConvert</span><span class="chip">Sentry</span></div></div>
+      <div class="card skill-group reveal"><h3>Quality, cloud and tooling</h3><div class="chips"><span class="chip">Jest</span><span class="chip">PHPUnit</span><span class="chip">SOLID</span><span class="chip">ESLint</span><span class="chip">Prettier</span><span class="chip">AWS EC2 and S3</span><span class="chip">Azure</span><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">Claude Code</span><span class="chip">MCP</span><span class="chip">JIRA</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <span class="eyebrow">Career</span>
+    <h2>Professional experience</h2>
+    <p class="sub">Three companies, nine years, and a steady move from PHP developer to Lead Developer.</p>
+    <div class="timeline">
+      <div class="job reveal">
+        <div class="job-head"><h3>Senior Software Engineer / Lead Developer</h3><span class="when mono">2021 to Present</span></div>
+        <div class="where">Biztech Consultancy, Ahmedabad</div>
+        <ul>
+          <li>Lead Developer on the Proofed platform for 3.5 years, heading a team of 7: task analysis and planning, technical direction, algorithm implementation, deployment and daily client communication.</li>
+          <li>Build client-facing front ends in React, Next.js and TypeScript, with atomic-design component libraries carried across 5+ client products.</li>
+          <li>Design and build REST APIs with JWT authentication, Swagger documentation and queue jobs for asynchronous processing.</li>
+          <li>Integrated 7+ third-party services end to end, including Stripe, Xero, Customer.io, Google OAuth2, Google Drive, Google Maps and CloudConvert.</li>
+          <li>Enforce quality through ESLint, Prettier, Sentry monitoring and code review, and mentor junior developers.</li>
+        </ul>
+        <div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">Laravel</span><span class="chip">CakePHP</span><span class="chip">Vue.js</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div>
+      </div>
+      <div class="job reveal">
+        <div class="job-head"><h3>Software Engineer</h3><span class="when mono">2019 to 2021</span></div>
+        <div class="where">SilverTouch Technologies, Ahmedabad</div>
+        <ul>
+          <li>Developed and maintained high-traffic government and enterprise web portals on Drupal, CakePHP, WordPress and a custom PHP MVC framework.</li>
+          <li>Portals included Software Technology Parks of India (STPI), NITIE and Pravasi Bharatiya Divas.</li>
+          <li>Built the front ends with HTML5, CSS3, JavaScript, jQuery and Ajax, and handled enhancements and production support after launch.</li>
+        </ul>
+        <div class="chips"><span class="chip">Drupal 7 and 8</span><span class="chip">CakePHP</span><span class="chip">WordPress</span><span class="chip">Custom PHP MVC</span><span class="chip">jQuery</span><span class="chip">MySQL</span></div>
+      </div>
+      <div class="job reveal">
+        <div class="job-head"><h3>Software Engineer</h3><span class="when mono">2017 to 2019</span></div>
+        <div class="where">Artifex Online, Ahmedabad</div>
+        <ul>
+          <li>Started as a PHP developer delivering client websites on WordPress and Drupal, building WordPress themes and plugins from scratch.</li>
+          <li>Converted PSD designs into pixel-accurate, fully responsive websites.</li>
+          <li>Delivered e-commerce and insurance builds for clients in the UK, Kenya and India.</li>
+        </ul>
+        <div class="chips"><span class="chip">PHP</span><span class="chip">WordPress</span><span class="chip">Drupal</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">jQuery</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="alt">
+  <div class="container">
+    <span class="eyebrow">Selected work</span>
+    <h2>Key projects</h2>
+    <p class="sub">Client products I have built, led or supported. Details are limited to what client agreements allow.</p>
+    <div class="grid-3">
+      <article class="card project reveal">
+        <span class="tag">Lead Developer, team of 7</span>
+        <h3>Proofed 1.0</h3>
+        <p>Proofreading and editing platform for documents. Led the full lifecycle for 3.5 years. Built a file-conversion plugin, an activity log and a public Business API documented with Swagger and secured with JWT, plus Stripe, Xero, Customer.io, Google OAuth2 and CloudConvert integrations on queue jobs.</p>
+        <div class="chips"><span class="chip">CakePHP</span><span class="chip">MySQL</span><span class="chip">REST API</span><span class="chip">JWT</span><span class="chip">Swagger</span><span class="chip">Stripe</span></div>
+      </article>
+      <article class="card project reveal">
+        <span class="tag">Frontend rebuild</span>
+        <h3>Proofed 2.0</h3>
+        <p>Rebuild of the platform on a typed React and Next.js front end consuming a .NET REST API. Atomic-design component layer with Redux, React Query and Formik, covered by Jest unit tests as it replaced the 1.0 feature set.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Redux</span><span class="chip">Jest</span></div>
+      </article>
+      <article class="card project reveal">
+        <span class="tag">Full stack, US mortgage</span>
+        <h3>HELOC</h3>
+        <p>Home equity line of credit product. Strapi-managed content pages plus a custom authenticated admin panel in Next.js, with the server side in Next.js API routes (Node.js) and a Prisma and PostgreSQL data layer I designed and migrated.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">TypeScript</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Strapi</span></div>
+      </article>
+      <article class="card project reveal">
+        <span class="tag">Headless CMS site, Brussels</span>
+        <h3>Neybor</h3>
+        <p>Public site for a coliving and private-apartment brand. Property catalogue with filtering by category and neighbourhood, dynamic per-property pages, SEO landing pages per district, and video-led hero and gallery components.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Strapi CMS</span><span class="chip">REST APIs</span></div>
+      </article>
+      <article class="card project reveal">
+        <span class="tag">Client products</span>
+        <h3>Calibre Scientific and Biozol</h3>
+        <p>Feature delivery, enhancements and ongoing production support across two client products built on Laravel and CakePHP with Vue.js front ends.</p>
+        <div class="chips"><span class="chip">Laravel</span><span class="chip">CakePHP</span><span class="chip">Vue.js</span><span class="chip">MySQL</span></div>
+      </article>
+      <article class="card project reveal">
+        <span class="tag">Government and CMS, 2017 to 2021</span>
+        <h3>Public-sector portals</h3>
+        <p>10+ client websites and portals, including Software Technology Parks of India (STPI), NITIE and Pravasi Bharatiya Divas, alongside e-commerce and insurance builds for clients in the UK, Kenya and India.</p>
+        <div class="chips"><span class="chip">Drupal</span><span class="chip">WordPress</span><span class="chip">CakePHP</span><span class="chip">Custom PHP MVC</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS + EDUCATION -->
+<section id="awards">
+  <div class="container">
+    <span class="eyebrow">Recognition</span>
+    <h2>Awards and education</h2>
+    <p class="sub">Recognised three years running for delivery quality and client impact.</p>
+    <div class="grid-2">
+      <div class="card award reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></div>
+        <div><h3>Appreciation Award, Biztech Consultancy</h3><p>2023, 2024 and 2025, for delivery quality and client impact.</p></div>
+      </div>
+      <div class="card award reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5M16 14.5c2.6 0 4.6 1.6 5.2 4.3"/></svg></div>
+        <div><h3>Team Spirit Award, Biztech Consultancy</h3><p>2025, for collaboration and support across project teams.</p></div>
+      </div>
+      <div class="card award reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+        <div><h3>Bachelor of Business Administration</h3><p>Apollo Institute of Engineering, Ahmedabad, 2016.</p></div>
+      </div>
+      <div class="card award reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v12H4z"/><path d="M8 21h8M12 17v4M8 10l2 2-2 2M13 14h3"/></svg></div>
+        <div><h3>Diploma in Information Technology</h3><p>Government Polytechnic, Gandhinagar, 2013.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="alt">
+  <div class="container">
+    <span class="eyebrow">Resume</span>
+    <h2>Download the CV that fits your role</h2>
+    <p class="sub">Both are two pages, ATS-friendly PDFs.</p>
+    <div class="grid-2">
+      <div class="card reveal">
+        <h3>Senior Full Stack Engineer</h3>
+        <p>Laravel, CakePHP, Node.js, Drupal, WordPress, React and Next.js. Backend, CMS and API work first.</p>
+        <a class="btn btn-primary" href="assets/Hardik_Patel_Senior_Full_Stack_Engineer_CV.pdf" download>Download full stack CV (PDF)</a>
+      </div>
+      <div class="card reveal">
+        <h3>Senior Frontend Engineer</h3>
+        <p>React, Next.js and TypeScript. Component libraries, state management and frontend quality first.</p>
+        <a class="btn btn-primary" href="assets/Hardik_Patel_Senior_Frontend_Engineer_CV.pdf" download>Download frontend CV (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Hiring a senior engineer? Let's talk.</h2>
+      <p class="sub">I am open to senior and lead full stack or frontend roles: remote for any time zone, on-site or hybrid in India, or overseas with visa sponsorship. I usually reply within a day.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:hardikpatel.hp2810@gmail.com?subject=Opportunity%20for%20Hardik%20Patel">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/hardik-patel-904767181z" target="_blank" rel="noopener">Message on LinkedIn</a>
+        <a class="btn btn-ghost" href="tel:+916352817666">Call +91 63528 17666</a>
+      </div>
+      <div class="contact-list">
+        <span>✉ hardikpatel.hp2810@gmail.com</span>
+        <span>📍 Ahmedabad, Gujarat, India</span>
+        <span>🕒 IST (UTC+5:30), flexible with US and EU hours</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">© <span id="year">2026</span> Hardik Patel. Built with plain HTML, CSS and JavaScript.</div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('themeBtn');
+  function setTheme(t) { root.setAttribute('data-theme', t); themeBtn.textContent = t === 'dark' ? '☀' : '☾'; }
+  var saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  setTheme(saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  navLinks.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Rotating role titles
+  var roles = ['Senior Full Stack Engineer', 'Senior Frontend Engineer', 'AI Engineer', 'Lead Developer'];
+  var roleEl = document.getElementById('role');
+  if (!reduce) {
+    var ri = 0, ci = roles[0].length, deleting = true;
+    (function tick() {
+      var word = roles[ri];
+      ci += deleting ? -1 : 1;
+      roleEl.textContent = word.slice(0, ci);
+      var delay = deleting ? 35 : 70;
+      if (!deleting && ci === word.length) { deleting = true; delay = 1900; }
+      else if (deleting && ci === 0) { deleting = false; ri = (ri + 1) % roles.length; delay = 300; }
+      setTimeout(tick, delay);
+    })();
+    setTimeout(function () {}, 0);
+  }
+
+  // Reveal on scroll and active nav link
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    reveals.forEach(function (el) { io.observe(el); });
+
+    var links = {};
+    navLinks.querySelectorAll('a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting && links[en.target.id]) {
+          Object.keys(links).forEach(function (k) { links[k].classList.remove('active'); });
+          links[en.target.id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('section[id]').forEach(function (s) { so.observe(s); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
